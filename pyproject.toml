@@ -1,0 +1,21 @@
+[project]
+name = "file_sorter"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Vlad Smorodskyi"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["asyncio (>=4.0.0,<5.0.0)", "aioshutil (>=1.6,<2.0)", "aiopath (>=0.7.7) ; python_version >= \"3.12\" and python_version < \"4\""]
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.14.3,<0.15.0)",
+    "pre-commit (>=4.3.0,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
